@@ -1,0 +1,116 @@
+/* ATHENS WILD WEEK 2026 - NEOCLASSICAL EDITORIAL CSS SYSTEM */
+:root {
+  /* Color Tokens */
+  --bg-alabaster: #E6E3DA;
+  --bg-surface: #EDEAE2;
+  --bg-card-facts: #EBE8DF;
+  --bg-accent-blue: #0038C5;
+  --bg-accent-blue-hover: #002BB0;
+  
+  --text-primary: #1A2436;
+  --text-secondary: #2C3A52;
+  --text-muted: #647085;
+  --text-blue: #0038C5;
+  --text-on-blue: #FFFFFF;
+  
+  --border-color: #D3D0C5;
+  --border-subtle: #DCD9CE;
+  --border-dark: #1A2436;
+  
+  /* Fonts */
+  --font-title: 'Cinzel Decorative', serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Grid & Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+}
+
+/* Base Reset & Background Setup */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  background-color: var(--bg-alabaster);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.45;
+  overflow-x: hidden;
+}
+
+/* Page Frame Container */
+.editorial-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  background-color: var(--bg-alabaster);
+}
+
+@media (min-width: 1024px) {
+  .editorial-container {
+    padding: 2rem 2.5rem;
+  }
+}
+
+/* Section Wrappers */
+.layout-section {
+  width: 100%;
+  position: relative;
+}
+
+/* Section Titles */
+.section-header-title {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+/* Image Assets Utility */
+.relief-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-alabaster);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bg-accent-blue);
+}
